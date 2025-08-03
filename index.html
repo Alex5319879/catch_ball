@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Catch the Ball Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav id="game-navbar">
+    <ul>
+      <li><button id="play-now-btn">Play Now</button></li>
+      <li><button id="bonus-items-btn">Bonus Items</button></li>
+      <li>
+        <button id="game-currency-btn">Game Currency</button>
+        <span id="currency-amount">0</span>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- Currency Modal -->
+  <div id="currency-modal" class="modal hidden">
+    <div class="modal-content">
+      <span class="close-btn" id="currency-modal-close">&times;</span>
+      <h2>Your Game Currency: <span id="modal-currency-amount">0</span></h2>
+      <h3>Purchase More Currency</h3>
+      <div id="currency-packages"></div>
+    </div>
+  </div>
+
+  <!-- Main Game Container -->
+  <div id="game-container">
+    <canvas id="game-canvas" tabindex="1"></canvas>
+    <div id="score-board">
+      Score: <span id="score">0</span>
+    </div>
+    <div id="lives-board">
+      Lives: <span id="lives">5</span>
+    </div>
+    <button id="start-btn">Start Game</button>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>

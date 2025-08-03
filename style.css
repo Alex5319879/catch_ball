@@ -1,0 +1,302 @@
+body {
+  background: #f0f4f8;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Navbar styles */
+#game-navbar {
+  background: #3f72af;
+  padding: 10px 20px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  margin-bottom: 15px;
+  box-sizing: border-box;
+}
+
+#game-navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+#game-navbar ul li {
+  display: inline;
+}
+
+#game-navbar button {
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 1em;
+  cursor: pointer;
+  padding: 8px 15px;
+  font-weight: 600;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+#game-navbar button:hover {
+  background-color: #1c4e80;
+}
+
+/* Game container */
+#game-container {
+  width: 90vw;
+  max-width: 400px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  box-sizing: border-box;
+  text-align: center;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#game-canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 3;
+  background: #e7eaf6;
+  border-radius: 10px;
+  outline: none;
+  margin-bottom: 15px;
+  user-select: none;
+  touch-action: none;
+}
+
+#score-board,
+#lives-board {
+  font-size: 1.2em;
+  margin-bottom: 10px;
+  color: #112d4e;
+  font-weight: 600;
+}
+
+#start-btn {
+  background: #3f72af;
+  color: #fff;
+  padding: 10px;
+  font-size: 1.1em;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  transition: background-color 0.2s ease;
+}
+
+#start-btn:hover {
+  background: #1c4e80;
+}
+body {
+  background: url('background.jpg') center center / cover no-repeat fixed;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+#bg-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(35, 40, 60, 0.25); /* Adjust alpha for more/less darkness */
+  pointer-events: none;
+  z-index: 0;
+}
+#game-navbar, #game-container {
+  position: relative;
+  z-index: 1;
+}
+body {
+  background: #f0f4f8;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Navbar styles */
+#game-navbar {
+  background: #3f72af;
+  padding: 10px 20px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  margin-bottom: 15px;
+  box-sizing: border-box;
+}
+
+#game-navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+#game-navbar ul li {
+  display: inline;
+  color: white;
+  user-select: none;
+}
+
+#game-navbar #currency-amount {
+  font-weight: bold;
+  margin-left: 8px;
+  color: #ffc107; /* gold color for currency */
+  user-select: none;
+}
+
+#game-navbar button {
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 1em;
+  cursor: pointer;
+  padding: 8px 15px;
+  font-weight: 600;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+#game-navbar button:hover {
+  background-color: #1c4e80;
+}
+
+/* Modal styles */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+}
+
+.modal.hidden {
+  display: none;
+}
+
+.modal-content {
+  background: white;
+  border-radius: 10px;
+  padding: 25px 30px;
+  width: 90%;
+  max-width: 400px;
+  box-sizing: border-box;
+  color: #112d4e;
+  text-align: center;
+  position: relative;
+}
+
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#currency-packages {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.currency-package {
+  background: #3f72af;
+  color: white;
+  padding: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.currency-package:hover {
+  background-color: #1c4e80;
+}
+
+/* Game container */
+#game-container {
+  width: 90vw;
+  max-width: 400px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  box-sizing: border-box;
+  text-align: center;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#game-canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 3;
+  background: #e7eaf6;
+  border-radius: 10px;
+  outline: none;
+  margin-bottom: 15px;
+  user-select: none;
+  touch-action: none;
+}
+
+#score-board,
+#lives-board {
+  font-size: 1.2em;
+  margin-bottom: 10px;
+  color: #112d4e;
+  font-weight: 600;
+}
+
+#start-btn {
+  background: #3f72af;
+  color: #fff;
+  padding: 10px;
+  font-size: 1.1em;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  transition: background-color 0.2s ease;
+}
+
+#start-btn:hover {
+  background: #1c4e80;
+}
+body {
+  background: url('background.jpg') center center / cover no-repeat fixed;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
